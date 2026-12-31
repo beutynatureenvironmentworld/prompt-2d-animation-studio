@@ -1,12 +1,13 @@
 {
-  "gag": "surprise",
+  "gag": "race",
   "best": {
     "score": 98.56,
     "expressions_used": [
       "focus",
       "grin",
       "neutral",
-      "shock"
+      "shock",
+      "worried"
     ],
     "pupils_per_head": 2,
     "fist_contact_error_px_measured_from_sprite": null,
@@ -14,7 +15,7 @@
     "contact_error_px_estimate": 0,
     "decoded_video_frame_difference": 15.935,
     "decoded_fist_recoil_difference": 0.0,
-    "decoded_frames": 168,
+    "decoded_frames": 170,
     "max_clipping_fraction": 0.0144,
     "clipped_frames": 7,
     "warnings": [
@@ -38,7 +39,7 @@
       "video": "candidate_0.mp4"
     },
     {
-      "score": 97.67,
+      "score": 97.65,
       "passed": true,
       "video": "candidate_1.mp4"
     }
